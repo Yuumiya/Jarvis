@@ -1,0 +1,13 @@
+[project]
+name = "jarvis-py13"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "openai-whisper>=20250625",
+    "pyaudio>=0.2.14",
+    "pyttsx3>=2.99",
+    "requests>=2.32.4",
+    "soundfile>=0.13.1",
+    "speechrecognition>=3.14.3",
+]
